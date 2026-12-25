@@ -1,0 +1,6 @@
+{
+  "LoggingEnabled": {
+    "TargetBucket": "portfolio-logs-shubham-beriwal",
+    "TargetPrefix": "access/"
+  }
+}

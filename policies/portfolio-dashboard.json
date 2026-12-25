@@ -1,0 +1,70 @@
+{
+  "start": "-P3D",
+  "periodOverride": "inherit",
+  "widgets": [
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 0,
+      "width": 12,
+      "height": 5,
+      "properties": {
+        "title": "Standard storage in bytes",
+        "region": "us-east-1",
+        "view": "singleValue",
+        "period": 86400,
+        "stat": "Average",
+        "setPeriodToTimeRange": false,
+        "metrics": [
+          [
+            "AWS/S3",
+            "BucketSizeBytes",
+            "BucketName",
+            "portfolio-shubham-beriwal-2024",
+            "StorageType",
+            "StandardStorage"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 0,
+      "width": 12,
+      "height": 5,
+      "properties": {
+        "title": "Objects across storage types",
+        "region": "us-east-1",
+        "view": "singleValue",
+        "period": 86400,
+        "stat": "Average",
+        "setPeriodToTimeRange": false,
+        "metrics": [
+          [
+            "AWS/S3",
+            "NumberOfObjects",
+            "BucketName",
+            "portfolio-shubham-beriwal-2024",
+            "StorageType",
+            "AllStorageTypes"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "alarm",
+      "x": 0,
+      "y": 5,
+      "width": 24,
+      "height": 5,
+      "properties": {
+        "title": "Portfolio alarms",
+        "alarms": [
+          "arn:aws:cloudwatch:us-east-1:ACCOUNT_ID:alarm:billing-safety-alarm",
+          "arn:aws:cloudwatch:us-east-1:ACCOUNT_ID:alarm:portfolio-size-alarm"
+        ]
+      }
+    }
+  ]
+}

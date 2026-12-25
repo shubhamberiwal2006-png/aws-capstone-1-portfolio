@@ -1,0 +1,26 @@
+{
+  "AlarmName": "portfolio-size-alarm",
+  "ActionsEnabled": true,
+  "AlarmActions": [
+    "arn:aws:sns:us-east-1:ACCOUNT_ID:portfolio-alerts"
+  ],
+  "Namespace": "AWS/S3",
+  "MetricName": "BucketSizeBytes",
+  "Dimensions": [
+    {
+      "Name": "BucketName",
+      "Value": "portfolio-shubham-beriwal-2024"
+    },
+    {
+      "Name": "StorageType",
+      "Value": "StandardStorage"
+    }
+  ],
+  "Statistic": "Average",
+  "Period": 86400,
+  "EvaluationPeriods": 1,
+  "DatapointsToAlarm": 1,
+  "Threshold": 50000000,
+  "ComparisonOperator": "GreaterThanThreshold",
+  "TreatMissingData": "missing"
+}

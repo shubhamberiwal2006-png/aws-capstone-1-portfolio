@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/site/
+!/site/v1/
+!/site/v2/
+!/site/v1/index.html
+!/site/v2/index.html
+!/site/error.html
+!/policies/
+!/policies/*.json
+!/tools/
+!/tools/configs.py
+!/tools/trail_event.py
+!/tools/check.py

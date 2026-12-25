@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "Management events",
+    "FieldSelectors": [
+      {
+        "Field": "eventCategory",
+        "Equals": [
+          "Management"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Portfolio object uploads",
+    "FieldSelectors": [
+      {
+        "Field": "eventCategory",
+        "Equals": [
+          "Data"
+        ]
+      },
+      {
+        "Field": "resources.type",
+        "Equals": [
+          "AWS::S3::Object"
+        ]
+      },
+      {
+        "Field": "resources.ARN",
+        "StartsWith": [
+          "arn:aws:s3:::portfolio-shubham-beriwal-2024/"
+        ]
+      },
+      {
+        "Field": "eventName",
+        "Equals": [
+          "PutObject"
+        ]
+      }
+    ]
+  }
+]

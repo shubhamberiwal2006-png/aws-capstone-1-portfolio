@@ -1,0 +1,22 @@
+{
+  "AlarmName": "billing-safety-alarm",
+  "ActionsEnabled": true,
+  "AlarmActions": [
+    "arn:aws:sns:us-east-1:ACCOUNT_ID:portfolio-alerts"
+  ],
+  "Namespace": "AWS/Billing",
+  "MetricName": "EstimatedCharges",
+  "Dimensions": [
+    {
+      "Name": "Currency",
+      "Value": "USD"
+    }
+  ],
+  "Statistic": "Maximum",
+  "Period": 21600,
+  "EvaluationPeriods": 1,
+  "DatapointsToAlarm": 1,
+  "Threshold": 5,
+  "ComparisonOperator": "GreaterThanThreshold",
+  "TreatMissingData": "missing"
+}
